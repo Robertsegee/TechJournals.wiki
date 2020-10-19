@@ -2,11 +2,11 @@
 
 ***
 
-1-Find account location/group
-2-Get path to a shared folder
-3-Create GPO and link the group
-4- Configure permissions
-5-GPO content and settings
+1. Find account location/group
+2. Get path to a shared folder
+3. Create GPO and link the group
+4. Configure permissions
+5. GPO content and settings
 
 ***
 
