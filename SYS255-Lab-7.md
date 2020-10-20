@@ -1,6 +1,8 @@
 10/20/20 Lab 7 Apache Lab: In this lab we configured a new VM called web01 which is a linux server. For the most part in this lab it was easy to make my way through, however there were minor issues that I was able to fix. One of these issues was wks not connecting to the internet. I fixed this by using a static IP rather than dynamic. The root of the issue is from the fact that the DHCP vm is gone therefore wks will no longer be able to use a dynamic IP for the time being. 
 
 
+***
+
 **Linux Domain Join:**
 For this part of the lab we had to have the linux server join the windows domain "robert.local". The first step was to install realmd, this would allow for me to have them in the same realm. the command I used to install was:
 sudo yum install realmd samba samba-common oddjob oddjob-mkhomedir sssd
