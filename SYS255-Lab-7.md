@@ -12,3 +12,13 @@ I was able to verify that it worked by using the realm list command. Following t
 
 ***
 **Apache installation and Firewall configuration**
+To install apache I used the command:
+yum install httpd
+Then in order to access the web server from browser I had to add HTTP and HTTPS to the firewall. This was done through the following commands:
+firewall-cmd --add-service=http --permanent
+firewall-cmd --add-service=https --permanent
+firewall-cmd --reload
+And then checked that it was there via the command:
+firewall-cmd --list-all
+
+After that I was able to successfully access the server from the browser. 
