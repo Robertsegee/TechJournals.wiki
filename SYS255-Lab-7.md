@@ -9,3 +9,4 @@ realm join --user=robert.segee-adm@robert.local robert.local
 I was able to verify that it worked by using the realm list command. Following that I further verified I was on the right path by logging in as a domain user on web01 and using the commands whoami, id, and pwd. Then I checked to make sure that web01-robert was in the active directory computers folder. 
 
 ***
+**Apache installation and Firewall configuration**
